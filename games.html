@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090713">
+    <title>ARCADE X | Game Center</title>
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="brand">
+        <span class="brand-icon">AX</span>
+        ARCADE <strong>X</strong>
+    </a>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="#game-library">GAME LIBRARY</a>
+    </nav>
+
+    <span class="status"><i></i> GAME CENTER ONLINE</span>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <div class="eyebrow">ARCADE X ORIGINALS</div>
+        <h1>THE <span>GAME CENTER</span></h1>
+        <p>Five games. Five adventures. One arcade.</p>
+    </section>
+
+    <section class="game-layout">
+
+        <aside class="game-sidebar" id="game-library">
+            <h2>GAME LIBRARY</h2>
+            <p class="muted">SELECT YOUR GAME</p>
+
+            <button class="game-choice active" data-game="neon">
+                <span>⚡</span>
+                <span><strong>Neon Rush</strong><small>Obstacle survival</small></span>
+            </button>
+
+            <button class="game-choice" data-game="space">
+                <span>🚀</span>
+                <span><strong>Space Explorer</strong><small>Space adventure</small></span>
+            </button>
+
+            <button class="game-choice" data-game="brain">
+                <span>🧩</span>
+                <span><strong>Brain Blocks</strong><small>Block puzzle</small></span>
+            </button>
+
+            <button class="game-choice" data-game="sky">
+                <span>☁️</span>
+                <span><strong>Sky Jumper</strong><small>Platform adventure</small></span>
+            </button>
+
+            <button class="game-choice" data-game="drift">
+                <span>🏎️</span>
+                <span><strong>Drift Legends</strong><small>Arcade racing</small></span>
+            </button>
+
+            <div class="sidebar-note">
+                <span>✦</span>
+                MORE GAMES COMING SOON
+            </div>
+        </aside>
+
+        <section class="game-area">
+
+            <div class="game-heading">
+                <div>
+                    <span class="eyebrow">NOW PLAYING</span>
+                    <h2 id="game-title">NEON RUSH</h2>
+                </div>
+                <div class="score-display">
+                    <small>YOUR SCORE</small>
+                    <strong id="score">0</strong>
+                </div>
+            </div>
+
+            <div class="canvas-wrap">
+                <canvas id="game-canvas" width="900" height="560">
+                    Your browser does not support Canvas.
+                </canvas>
+
+                <div class="game-overlay" id="game-overlay">
+                    <div class="overlay-content">
+                        <span class="overlay-icon" id="overlay-icon">⚡</span>
+                        <h2 id="overlay-title">READY TO PLAY?</h2>
+                        <p id="overlay-description">
+                            Choose your game and begin your adventure.
+                        </p>
+                        <button id="start-button">START GAME →</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-toolbar">
+                <div class="game-stats">
+                    <div>
+                        <small>BEST SCORE</small>
+                        <strong id="best-score">0</strong>
+                    </div>
+                    <div>
+                        <small>GAME STATUS</small>
+                        <strong id="game-status">READY</strong>
+                    </div>
+                </div>
+
+                <button id="restart-button">↻ RESTART</button>
+            </div>
+
+            <div class="controls-panel">
+                <h3>HOW TO PLAY</h3>
+                <p id="instructions">
+                    Use the left and right arrow keys or A and D to dodge obstacles.
+                </p>
+
+                <div class="keyboard-controls">
+                    <span>← LEFT</span>
+                    <span>→ RIGHT</span>
+                    <span>SPACE / ENTER</span>
+                </div>
+
+                <div class="touch-controls">
+                    <button id="left-button" aria-label="Move left">←</button>
+                    <button id="right-button" aria-label="Move right">→</button>
+                    <button id="action-button">ACTION</button>
+                </div>
+            </div>
+
+        </section>
+    </section>
+
+    <section class="coming-soon">
+        <span class="eyebrow">THE ARCADE IS GROWING</span>
+        <h2>15 MORE GAMES <span>ON THE WAY.</span></h2>
+        <p>New adventures will be added as ARCADE X expands.</p>
+    </section>
+
+</main>
+
+<footer>
+    <strong>ARCADE X</strong>
+    <span>PLAY. EXPLORE. LEVEL UP.</span>
+    <span>GAME PACK 01 • 2026</span>
+</footer>
+
+<script src="games.js"></script>
+</body>
+</html>
